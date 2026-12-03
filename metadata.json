@@ -1,0 +1,6 @@
+{
+  "name": "RestaurantFlow",
+  "description": "Multi-tenant restaurant management, POS, food ordering, and AI customer support platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
